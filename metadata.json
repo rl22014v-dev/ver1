@@ -1,0 +1,5 @@
+{
+  "name": "Head Movement Analyzer",
+  "description": "An application that analyzes head movements in video files, providing data export and AI-powered summaries.",
+  "requestFramePermissions": []
+}
